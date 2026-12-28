@@ -1,11 +1,9 @@
 ---
 kicker: First Sights | Live Sketching Duo
-headline: '"Art as Diary" im Palais Festetics'
-image: \images\uploads\FS_gallery_full-display_4x3_20261011.jpg
+headline: 'Ausstellungen im Palais Festetics'
+image: \images\uploads\FS_cover_eyes_4x3_no-frame.jpg
 order: 4
 tags: aktuelles
 ---
 
-Und <a href="https://daphnesander.com/first-sights" target="_blank" rel="noopener noreferrer">First Sights</a> sind dabei! Nach der zauberschönen Eröffnung im Oktober sind unsere Duo-Werke auch bei der nächsten Ausstellung im Palais zu sehen.
-
-ART AS DIARY | Ausstellung - Workshops - Live-Musik | So., 22. 11., 12 bis 21 Uhr | Berggasse 16, 1090 Wien | Eintritt frei!
+Nach einigen zauberschönen Vernissagen sind unsere Duo-Werke <a href="https://daphnesander.com/first-sights" target="_blank" rel="noopener noreferrer">'First Sights'</a> weiterhin bei Pop-Up-Events im Palais Festetics (Wien) zu sehen. Und zu kaufen! Im Art Shop sind ausgewählte Skizzen als A5-Druck verfügbar. Infos zu den Veranstaltungen gibt es <a href="https://www.instagram.com/0dysseusart/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer">hier</a>.

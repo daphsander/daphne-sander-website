@@ -139,7 +139,7 @@ collections:
       - { label: "Detailseitentext", name: "body", widget: "markdown", hint: 'Einzelne Absätze zentrieren: <p class="text-center">Text</p> verwenden.' }
       - { label: "Inszenierungsschlüssel-Bild (nur bei eigener Detailseite)", name: "schluessel_image", widget: "image", required: false }
       - { label: "Inszenierungsschlüssel-PDF (öffnet beim Klick auf das Bild)", name: "schluessel_pdf", widget: "file", required: false }
-      - { label: "Preise & Lizensstufen-PDF (nur bei eigener Detailseite)", name: "pricing_pdf", widget: "file", required: false }
+      - { label: "Preise & Lizenzstufen-PDF (nur bei eigener Detailseite)", name: "pricing_pdf", widget: "file", required: false }
       - label: "Einblicke-Bilder (nur bei eigener Detailseite)"
         name: "einblicke"
         widget: "list"

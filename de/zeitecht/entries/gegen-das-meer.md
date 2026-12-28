@@ -12,7 +12,7 @@ is_detailed: true
 schluessel_image: \images\uploads\inszenierungsschlüssel-gegen-das-meer.jpg
 schluessel_pdf: \images\uploads\Leseansicht-GDM-Heft-Inszenierungsschlüssel-komprimiert.pdf
 order: 2
-pricing_pdf: \images\uploads\Preise-und-Lizensstufen-Zeitecht.pdf
+pricing_pdf: \images\uploads\Preise-und-Lizenzstufen-Zeitecht.pdf
 layout: zeitecht-detail.njk
 permalink: /zeitecht/gegen-das-meer/index.html
 tags: zeitecht

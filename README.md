@@ -26,7 +26,7 @@ placeholder for **Der Schimmelreiter**, based on what's been discussed — check
 it over and adjust anything that doesn't match your intent.
 
 ### ZEITECHT pricing PDF
-Each ZEITECHT detail page can link its **Preise & Lizensstufen (PDF) →** title
+Each ZEITECHT detail page can link its **Preise & Lizenzstufen (PDF) →** title
 to a pricing PDF by setting `pricing_pdf` in its front matter (or uploading the
 file in the CMS). The PDF opens in a new tab on desktop and downloads on mobile.
 
